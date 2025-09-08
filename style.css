@@ -1,0 +1,184 @@
+/* ===============================
+   Global Style Variables
+   Based on Front-end Mentor Guide
+================================= */
+:root {
+  /* Layout */
+  --mobile-width: 375px;
+  --tablet-width: 768px;
+  --desktop-width: 1440px;
+
+  /* Colors */
+  --white: hsl(0, 0%, 100%);
+  --stone-100: hsl(30, 54%, 90%);
+  --stone-150: hsl(30, 18%, 87%);
+  --stone-600: hsl(30, 10%, 34%);
+  --stone-900: hsl(24, 5%, 18%);
+  --brown-800: hsl(14, 45%, 36%);
+  --rose-800: hsl(332, 51%, 32%);
+  --rose-50: hsl(330, 100%, 98%);
+
+  /* Typography */
+  --font-size-base: 16px;
+  --font-family-serif: "Young Serif", serif;
+  --font-family-sans: "Outfit", sans-serif;
+  --font-weight-regular: 400;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: var(--font-family-sans);
+  font-size: var(--font-size-base);
+  color: var(--stone-900);
+  background-color: var(--stone-100);
+  font-weight: var(--font-weight-regular);
+  overflow-x: hidden;
+  width: 100vw;
+  max-width: var(--desktop-width);
+  padding: 20px;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.container {
+  width: 70%;
+  background-color: var(--white);
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  justify-content: center;
+  gap: 20px;
+  padding: 30px;
+  border-radius: 20px;
+}
+
+.hero {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+img {
+  width: 100%;
+  border-radius: 20px;
+  object-fit: cover;
+}
+
+.description {
+  margin: 20px 0;
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--font-family-serif);
+  font-weight: var(--font-weight-regular);
+  color: var(--brown-800);
+}
+
+.preparation,
+.ingredients,
+.instructions,
+.nutrition {
+  width: 100%;
+  padding: 20px;
+}
+
+.title {
+  color: var(--stone-900);
+}
+
+.prep-title {
+  color: var(--rose-800);
+}
+
+.preparation {
+  background-color: var(--stone-100);
+  border-radius: 10px;
+}
+
+.prep-list {
+  list-style-position: inside; /* brings dots inside */
+  padding-left: 4px;
+}
+
+li {
+  padding: 6px;
+}
+
+.instruction-list-item-key {
+  font-weight: var(--font-weight-bold);
+}
+
+hr {
+  background-color: var(--stone-600);
+  height: 1px;
+  width: 100%;
+  opacity: 0.4;
+}
+
+.nutrition {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.nutrition-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.nutrition-list-item {
+  display: flex;
+  align-items: center;
+}
+
+.item-name,
+.item-value {
+  flex: 1;
+}
+
+.item-value {
+  color: var(--rose-800);
+  font-weight: var(--font-weight-bold);
+}
+
+@media only screen and (max-width: 768px) {
+  .container {
+    width: 90%;
+  }
+}
+
+@media only screen and (max-width: 375px) {
+  body {
+    background-color: var(--white);
+    padding: 0;
+  }
+
+  .container {
+    width: 100vw;
+    padding-top: 0;
+    border-radius: 0;
+  }
+
+  .image-container {
+    width: 100vw;
+    /* margin: 0; */
+  }
+
+  .image-container img {
+    width: 100vw;
+    border-radius: 0;
+    /* display: block; */
+  }
+}
