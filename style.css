@@ -111,6 +111,10 @@ h3 {
   padding-left: 4px;
 }
 
+.prep-list-item::marker {
+  color: var(--rose-800);
+}
+
 li {
   padding: 6px;
 }
